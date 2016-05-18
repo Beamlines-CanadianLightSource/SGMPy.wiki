@@ -47,7 +47,9 @@ Please check Praxes documentation:  http://praxes.readthedocs.io/en/latest/index
 - Flexible, embeddable interpreters to load into your own projects.
 - Easy to use, high performance tools for parallel computing.
 
-#### 3.2 How to run jupyter
+![](https://ipython.org/_images/ipy_0.13.png)
+
+#### 3.2 How to run Jupyter
 a. In Command Line or Terminal, go to the directory that stored your iPython notebook files (.ipynb)
 
 `cd dir-name`
