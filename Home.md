@@ -8,4 +8,4 @@ We are developing data analysis tools using Python and running on Jupyter.
 
 ### Getting start
 
-Please follow the installation instruction.
+Please follow the **Installation and Getting start** instruction.
