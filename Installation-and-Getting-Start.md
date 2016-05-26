@@ -1,5 +1,3 @@
-# Installation and Getting Start
-
 ### 1 Anaconda
 
 #### 1.1 Why we would like to install Anaconda?
