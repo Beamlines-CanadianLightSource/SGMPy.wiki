@@ -11,7 +11,7 @@ First, we need to make sure your computer is running a 64-bit Operating System, 
 
 Then, please download and install Anaconda **64-bit** with **Python 2.7**:  https://www.continuum.io/downloads
 
----
+--
 
 ### 2. Praxes
 #### 2.1 Why we need to install Praxes separately?
