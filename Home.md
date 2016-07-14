@@ -13,4 +13,4 @@ Please follow the **Installation and Getting Start** instruction
 
 ## Facing issues and problems?
 
-Please keep in mind Google is the best teacher I have ever seen. Also, there are lots of documentations online :octocat::octocat:
+Please keep in mind **Google** is the best teacher I have ever seen. Also, there are lots of documentations online :octocat::octocat:
