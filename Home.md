@@ -3,7 +3,7 @@
 
 ### What is our SGM-Beamline project?
 
-We are developing data analysis tools using [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) and running on [Jupyter](http://jupyter.org/).
+We are developing data analysis tools using [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) and running on a python notebook called [Jupyter](http://jupyter.org/) .
 
 
 ### Getting start?
