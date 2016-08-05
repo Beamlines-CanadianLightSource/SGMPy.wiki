@@ -1,9 +1,9 @@
-# SGM-Beamline wiki
+# SGMPy Wiki
 
 
-### What is our SGM-Beamline project?
+### What is our SGMPy project?
 
-We are developing data analysis tools using [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) and running on a python notebook called [Jupyter](http://jupyter.org/) .
+We are developing data analysis tools using [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) and running on [Jupyter](http://jupyter.org/).  Jupyter(aka IPython Notebook) is a program to run our SGMPy methods directly inside web browser. 
 
 
 ### Getting start?
