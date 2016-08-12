@@ -1,1 +1,1 @@
-High Resolution Spherical Grating Monochromator (SGM) at Canadian Light Source
+SGMPy is for High Resolution Spherical Grating Monochromator (SGM) at Canadian Light Source
